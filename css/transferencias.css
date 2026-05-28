@@ -1,0 +1,7 @@
+input:valid{ /* Si las entradas de formulario son validas, cambio el color del borde */
+    border-color: #04171b;
+}
+
+input:valid::placeholder{ /* Si las entradas de formulario son validas cambio el color del placeholder */
+    color: #04171b;
+}

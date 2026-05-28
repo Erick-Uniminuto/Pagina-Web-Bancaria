@@ -1,0 +1,30 @@
+<!-- Todo lo que se encuentra al frente de la palabra reservada 'class' -->
+<!-- son estilos de tailwind y no defien la clase de la etiqueta -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Error</title>
+    <script src='https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4'></script>
+</head>
+<body>
+    <main aria-label="accion exitosa" class="h-screen flex flex-col justify-center items-center"> <!-- Cabecera de la pagina web -->
+        <a href="#" aria-hidden="true" class="cursor-default p-5 bg-[#e8ce88] rounded-full border border-5 border-[#04171b]">
+            <svg xmlns="http://www.w3.org/2000/svg" width="200px" height="200px" fill="currentColor" class="bi bi-x-lg" viewBox="0 0 16 16" aria-label="indicador de error">
+                <path d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8z" aria-hidden="true"/>
+            </svg> <!-- Icono de una equis representando un error -->
+        </a>
+        <h2 aria-label="mensaje de transferencia erronea" class="text-4xl mt-4 font-semibold">
+            Tipo de error
+        </h2> <!-- Espacio para indicar el tipo de error -->
+        <h4 aria-label="descripcion del error" class="text-center text-2xl mt-3">
+            Descripción del error
+        </h4> <!-- Espacio para indicar la descripcion del error -->
+        <button aria-label="boton con una opcion" type="button" class="
+            bg-[#04171b] text-[#e8ce88] px-12 py-2 rounded-md text-2xl mt-7 hover:scale-102 transition-transform cursor-pointer">
+            Mensaje del boton
+        </button> <!-- Boton para volver a la seccion anterior -->
+    </main>
+</body>
+</html>

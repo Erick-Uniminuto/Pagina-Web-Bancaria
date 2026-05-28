@@ -1,0 +1,29 @@
+<!-- Todo lo que se encuentra al frente de la palabra reservada 'class' -->
+<!-- son estilos de tailwind y no defien la clase de la etiqueta -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exito</title>
+    <script src='https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4'></script>
+</head>
+<body>
+    <main aria-label="accion exitosa" class="h-screen flex flex-col justify-center items-center"> <!-- Contenido princpal de la pagina -->
+        <a href="#" aria-hidden="true" class="cursor-default p-5 bg-[#e8ce88] rounded-full border border-5 border-[#04171b]">
+            <svg xmlns="http://www.w3.org/2000/svg" width="200px" height="200px" fill="currentColor" class="bi bi-check2" viewBox="0 0 16 16" aria-label="palomita indicando exito en la transferencia">
+                <path d="M13.854 3.646a.5.5 0 0 1 0 .708l-7 7a.5.5 0 0 1-.708 0l-3.5-3.5a.5.5 0 1 1 .708-.708L6.5 10.293l6.646-6.647a.5.5 0 0 1 .708 0" aria-hidden="true"/>
+            </svg> <!-- Icono representando un check -->
+        </a>
+        <h2 aria-label="mensaje de transferencia exitosa" class="mt-6 text-3xl font-semibold">
+            Acción realizada con éxito
+        </h2> <!-- Indicador de exito en la transferencia -->
+        <a href="./home.html" aria-label="volver al menu principal">
+            <button aria-label="boton para volver al menu principal" type="button" class="
+            bg-[#04171b] text-[#e8ce88] px-12 py-2 rounded-md text-2xl mt-8 hover:scale-102 transition-transform cursor-pointer">
+                Volver al menú
+            </button>
+        </a> <!-- Boton para volver al menu principal -->
+    </main>
+</body>
+</html>

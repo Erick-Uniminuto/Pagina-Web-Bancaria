@@ -1,0 +1,7 @@
+#correo_field:valid{ /* Coloco un color de borde al campo de entrada para el correo electronico */ 
+    border-color: #04171b;
+}
+
+#correo_field:valid::placeholder{ /* Si el campo de correo es correcto se cambia el color del texto */
+    color: #04171b;
+}

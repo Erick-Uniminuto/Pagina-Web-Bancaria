@@ -1,0 +1,49 @@
+<!-- Todo lo que se encuentra al frente de la palabra reservada 'class' -->
+<!-- son estilos de tailwind y no defien la clase de la etiqueta -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cambiar Contraseña</title>
+    <script src='https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4'></script>
+</head>
+<body>
+    <header aria-label="Opcion para volver atras" class=" 
+    bg-white h-25 min-w-96 flex flex-row justify-start items-center"class="pl-8"> <!-- Cabecera de la pagina web -->
+        <a href="./personalizacion-perfil.html" aria-label="opcion para volver al menu principal" class="pl-8">
+            <svg xmlns="http://www.w3.org/2000/svg" width="60px" height="60px" fill="currentColor" class="bi bi-arrow-left" viewBox="0 0 16 16" aria-label="flecha apuntando hacia la izquierda">
+                <path fill-rule="evenodd" d="M15 8a.5.5 0 0 0-.5-.5H2.707l3.147-3.146a.5.5 0 1 0-.708-.708l-4 4a.5.5 0 0 0 0 .708l4 4a.5.5 0 0 0 .708-.708L2.707 8.5H14.5A.5.5 0 0 0 15 8" aria-hidden="true"/>
+            </svg> <!-- Icono para representar una flecha -->
+        </a>
+    </header>
+    <main aria-label="seccion para el cambio de la contaseña" class="min-w-96 flex flex-col justify-center items-center mt-9"> <!-- Presentacion del contenido principal -->
+        <h1 aria-label="titulo de la pagina web" class="font-semibold text-4xl">
+            Cambiar Contraseña
+        </h1> <!-- Seccion para el mostrar el cambio de contraseña -->
+        <form action="#" aria-label="formulario para cambiar la contraseña" class="flex flex-col justify-center items-center" id="enviar-informacion"> <!-- Formulario de cambio de contraseña -->
+            <fieldset aria-label="seccion del formulario para ingresar la nueva contraseña" class="
+                relative px-4 w-full flex justify-center items-center">
+                <label for="nueva_field" aria-label="campo para escribir la nueva contraseña" hidden>
+                    Nueva contraseña
+                </label>
+                <input  placeholder="Nueva contraseña" type="password" id="nueva_field" aria-label="ingresar nueva contraseña" required maxlength="20" name="nueva contraseña" class="
+                    bg-transparent p-3 w-71 rounded-md border border-[#7c807d] border-2  placeholder-[#7c807d] outline-none focus:border-[#04171b] focus:placeholder-[#04171b] mt-7">
+            </fieldset> <!-- Seccion para ingresar la nueva contraseña -->
+            <fieldset aria-label="seccion del formulario para confirmar la contraseña" class="
+                relative px-4 w-full flex justify-center items-center">
+                <label for="nueva_contraseña" aria-label="campo para confirmar la nueva contaseña" hidden>
+                    Confirmar contraseña
+                </label>
+                <input placeholder="Confirmar contraseña" type="password" id="nueva_contraseña" aria-label="confirmar contraseña" required maxlength="20" name="confirmar contraseña" class="
+                    bg-transparent p-3 w-71 rounded-md border border-[#7c807d] border-2  placeholder-[#7c807d] outline-none focus:border-[#04171b] focus:placeholder-[#04171b] mt-3"> 
+            </fieldset> <!-- Seccion para volver a digitar la contraseña -->
+            <button aria-label="boton para cambiar la contraseña" type="submit" id="btn-cambio" class="
+            bg-[#04171b] text-[#e8ce88] px-12 py-2 rounded-md text-lg mt-5 hover:scale-102 transition-transform cursor-pointer">
+                Cambiar contraseña
+            </button> <!-- Boton para realizar el cambio de contraseña -->
+        </form>
+        <script src="../scripts/cambio_contraseña.js"></script> <!-- Script para interactividad -->
+    </main>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!-- Todo lo que se encuentra al frente de la palabra reservada 'class' -->
+<!-- son estilos de tailwind y no defien la clase de la etiqueta -->
+<!--  -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aviso!!!</title>
+    <script src='https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4'></script>
+</head>
+<body>
+    <main aria-label="contenido del aviso" class="h-screen flex flex-col justify-center items-center"> <!-- Contenido principal de la pagina -->
+        <div aria-hidden="true" class="border border-3 border-[#04171b] flex flex-col mx-3"> <!-- Contenedor grande para ordenar los demas componentes -->
+            <div aria-hidden="true" class="text-center text-2xl font-semibold p-4 pt-9 min-w-96">
+                <h2 aria-label="mensaje del aviso">
+                    Mensaje del aviso
+                </h2> <!-- Texto para el aviso -->
+            </div> <!-- Componente para el titulo de la pagina web -->
+            <div aria-label="opciones del aviso" class="flex flex-row justify-center items-center pl-9 pb-9 pr-9 gap-x-4 min-w-96">
+                <button aria-label="aceptar y seguir" type="button" class="
+            bg-[#04171b] text-[#e8ce88] px-12 py-2 rounded-md text-lg mt-5 hover:scale-102 transition-transform cursor-pointer w-40">
+                    Ok
+                </button> <!-- Boton de OK -->
+                <button aria-label="cancelar" type="button" class="
+            bg-[#04171b] text-[#e8ce88] px-12 py-2 rounded-md text-lg mt-5 hover:scale-102 transition-transform cursor-pointer w-40">
+                    Cancelar
+                </button> <!-- Boton para cancelar -->
+            </div>
+        </div>
+    </main>
+</body>
+</html>

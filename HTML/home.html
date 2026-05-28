@@ -1,0 +1,118 @@
+<!-- Todo lo que se encuentra al frente de la palabra reservada 'class' -->
+<!-- son estilos de tailwind y no defien la clase de la etiqueta -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina de Inicio</title>
+    <script src='https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4'></script>
+</head>
+<body class="pb-10">
+    <header aria-label="Cabecera de la pagina web" class="
+    bg-[#e8ce88] h-25 min-w-96"> <!-- Cabecera de la pagina web -->
+        <nav aria-label="barra de navegacion" class="flex flex-row justify-between items-center px-8 h-full">
+            <a href="./personalizacion-perfil.html" aria-label="ir a la configuracion del usuario">
+                <svg xmlns="http://www.w3.org/2000/svg" width="60px" height="60px" fill="currentColor" class="bi bi-person" viewBox="0 0 16 16" aria-label="icono SVG para representar la foto de perfil del usuario">
+                    <path d="M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6m2-3a2 2 0 1 1-4 0 2 2 0 0 1 4 0m4 8c0 1-1 1-1 1H3s-1 0-1-1 1-4 6-4 6 3 6 4m-1-.004c-.001-.246-.154-.986-.832-1.664C11.516 10.68 10.289 10 8 10s-3.516.68-4.168 1.332c-.678.678-.83 1.418-.832 1.664z" aria-hidden="true"/>
+                </svg> <!-- Icono para representar la foto de perfil -->
+            </a>
+            <div aria-hidden="true" class="flex flex-row justify-between items-center gap-x-9">
+                <a href="./notificaciones.html" aria-label="boton para ver las notificaciones">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="60px" height="60px" fill="currentColor" class="bi bi-bell-fill" viewBox="0 0 16 16" aria-label="notificaciones">
+                        <path d="M8 16a2 2 0 0 0 2-2H6a2 2 0 0 0 2 2m.995-14.901a1 1 0 1 0-1.99 0A5 5 0 0 0 3 6c0 1.098-.5 6-2 7h14c-1.5-1-2-5.902-2-7 0-2.42-1.72-4.44-4.005-4.901" aria-hidden="true"/>
+                    </svg>
+                </a>
+                <a href="./atencion_usuario.html" aria-label="boton para dirigirse a la seccion de atencion al usuario">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="60px" height="60px" fill="currentColor" class="bi bi-question-circle" viewBox="0 0 16 16">
+                        <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14m0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16" aria-hidden="true"/>
+                        <path d="M5.255 5.786a.237.237 0 0 0 .241.247h.825c.138 0 .248-.113.266-.25.09-.656.54-1.134 1.342-1.134.686 0 1.314.343 1.314 1.168 0 .635-.374.927-.965 1.371-.673.489-1.206 1.06-1.168 1.987l.003.217a.25.25 0 0 0 .25.246h.811a.25.25 0 0 0 .25-.25v-.105c0-.718.273-.927 1.01-1.486.609-.463 1.244-.977 1.244-2.056 0-1.511-1.276-2.241-2.673-2.241-1.267 0-2.655.59-2.75 2.286m1.557 5.763c0 .533.425.927 1.01.927.609 0 1.028-.394 1.028-.927 0-.552-.42-.94-1.029-.94-.584 0-1.009.388-1.009.94" aria-hidden="true"/>
+                    </svg>
+                </a>
+            </div> <!-- Seccion izquierda de la cabecera donde se encuentra dos iconos -->
+        </nav>
+    </header>
+    <main aria-label="seccion del saldo" class="flex flex-row justify-self-center items-center mt-7 min-w-96"> <!-- Contenido principal de la pagina web -->
+        <div aria-hidden="true" class="min-w-96 max-w-110 text-center"> <!-- Seccion para el saldo del usaurio -->
+            <h1 aria-label="titulo de la pagina" class="text-5xl">
+                Saldo
+            </h1> <!-- Indicador de la seccion de saldo -->
+            <h2 aria-label="saldo del usuario" class="mt-4 text-4xl">
+                $******
+            </h2> <!-- Saldo disponible del usuario -->
+            <a href="./mi_codigo_QR.html" aria-label="dirigirse al codigo QR">
+                <button aria-label="ingresar a la seccion de mi codigo QR" type="button" class="
+            bg-[#04171b] text-[#e8ce88] px-12 py-2 rounded-md text-lg mt-5 hover:scale-102 transition-transform cursor-pointer" >
+                    Mi codigo QR
+                </button>
+            </a> <!-- Boton para acceder a la seccion de codigo QR -->
+        </div>
+    </main>
+
+    <section aria-label="menu de opciones" class="min-w-96 flex flex-col justify-center items-center mt-13"> <!-- Inicio de una nueva seccion -->
+        <div aria-hidden="true" class="grid grid-cols-2 grid-rows-2 gap-y-6"> 
+            <div aria-hidden="true" class="text-center flex flex-col justify-center items-center"> <!-- Seccion para representar un servicio -->
+                <a href="./transferencias.html" aria-label="realizar transferencias"
+                class="p-2 border border-4 hover:scale-103 transition-transform hover:bg-[#e8ce88] active:bg-[#e8ce8883]">
+                     <svg xmlns="http://www.w3.org/2000/svg" width="35px" height="35px" fill="currentColor" class="bi bi-currency-dollar" viewBox="0 0 16 16" aria-label="svg de dinero">
+                        <path d="M4 10.781c.148 1.667 1.513 2.85 3.591 3.003V15h1.043v-1.216c2.27-.179 3.678-1.438 3.678-3.3 0-1.59-.947-2.51-2.956-3.028l-.722-.187V3.467c1.122.11 1.879.714 2.07 1.616h1.47c-.166-1.6-1.54-2.748-3.54-2.875V1H7.591v1.233c-1.939.23-3.27 1.472-3.27 3.156 0 1.454.966 2.483 2.661 2.917l.61.162v4.031c-1.149-.17-1.94-.8-2.131-1.718zm3.391-3.836c-1.043-.263-1.6-.825-1.6-1.616 0-.944.704-1.641 1.8-1.828v3.495l-.2-.05zm1.591 1.872c1.287.323 1.852.859 1.852 1.769 0 1.097-.826 1.828-2.2 1.939V8.73z" aria-hidden="true"/>
+                    </svg> <!-- Icono del servicio -->
+                </a>
+                <h4 aria-label="texto indicador de la opcion transferencias" class="font-semibold text-base">
+                        Transferencias
+                </h4> <!-- Nombre del servicio -->
+            </div> 
+
+            <div aria-hidden="true" class="text-center flex flex-col justify-center items-center"> <!-- Seccion de un servicio -->
+                <a href="./servicios_publicos.html" aria-label="dirigirse al apartado de pago de servicios publicos"
+                class="p-2 border border-4 hover:scale-103 transition-transform hover:bg-[#e8ce88] active:bg-[#e8ce8883]">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="35px" height="35px" fill="currentColor" class="bi bi-receipt" viewBox="0 0 16 16" aria-label="icono svg de una factura">
+                        <path d="M1.92.506a.5.5 0 0 1 .434.14L3 1.293l.646-.647a.5.5 0 0 1 .708 0L5 1.293l.646-.647a.5.5 0 0 1 .708 0L7 1.293l.646-.647a.5.5 0 0 1 .708 0L9 1.293l.646-.647a.5.5 0 0 1 .708 0l.646.647.646-.647a.5.5 0 0 1 .708 0l.646.647.646-.647a.5.5 0 0 1 .801.13l.5 1A.5.5 0 0 1 15 2v12a.5.5 0 0 1-.053.224l-.5 1a.5.5 0 0 1-.8.13L13 14.707l-.646.647a.5.5 0 0 1-.708 0L11 14.707l-.646.647a.5.5 0 0 1-.708 0L9 14.707l-.646.647a.5.5 0 0 1-.708 0L7 14.707l-.646.647a.5.5 0 0 1-.708 0L5 14.707l-.646.647a.5.5 0 0 1-.708 0L3 14.707l-.646.647a.5.5 0 0 1-.801-.13l-.5-1A.5.5 0 0 1 1 14V2a.5.5 0 0 1 .053-.224l.5-1a.5.5 0 0 1 .367-.27m.217 1.338L2 2.118v11.764l.137.274.51-.51a.5.5 0 0 1 .707 0l.646.647.646-.646a.5.5 0 0 1 .708 0l.646.646.646-.646a.5.5 0 0 1 .708 0l.646.646.646-.646a.5.5 0 0 1 .708 0l.646.646.646-.646a.5.5 0 0 1 .708 0l.646.646.646-.646a.5.5 0 0 1 .708 0l.509.509.137-.274V2.118l-.137-.274-.51.51a.5.5 0 0 1-.707 0L12 1.707l-.646.647a.5.5 0 0 1-.708 0L10 1.707l-.646.647a.5.5 0 0 1-.708 0L8 1.707l-.646.647a.5.5 0 0 1-.708 0L6 1.707l-.646.647a.5.5 0 0 1-.708 0L4 1.707l-.646.647a.5.5 0 0 1-.708 0z" aria-hidden="true"/>
+                        <path d="M3 4.5a.5.5 0 0 1 .5-.5h6a.5.5 0 1 1 0 1h-6a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h6a.5.5 0 1 1 0 1h-6a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h6a.5.5 0 1 1 0 1h-6a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h6a.5.5 0 0 1 0 1h-6a.5.5 0 0 1-.5-.5m8-6a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 0 1h-1a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 0 1h-1a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 0 1h-1a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 0 1h-1a.5.5 0 0 1-.5-.5" aria-hidden="true"/>
+                    </svg> <!-- Icono del servicio -->
+                </a>
+                <h4 aria-label="opcion para pago de servicios publicos" class="font-semibold">
+                    Pago de servicios publicos
+                </h4> <!-- Nombre del servicio -->
+            </div>
+
+            <div aria-hidden="true" class="text-center flex flex-col justify-center items-center"> <!-- Seccion del servicio -->
+                <a href="./nuestros_servicios.html" aria-label="dirigirse a los servicios del banco"
+                class="p-2 border border-4 hover:scale-103 transition-transform hover:bg-[#e8ce88] active:bg-[#e8ce8883]">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="35px" height="35px" fill="currentColor" class="bi bi-person-fill-gear" viewBox="0 0 16 16" aria-label="nuestros servicios">
+                        <path d="M11 5a3 3 0 1 1-6 0 3 3 0 0 1 6 0m-9 8c0 1 1 1 1 1h5.256A4.5 4.5 0 0 1 8 12.5a4.5 4.5 0 0 1 1.544-3.393Q8.844 9.002 8 9c-5 0-6 3-6 4m9.886-3.54c.18-.613 1.048-.613 1.229 0l.043.148a.64.64 0 0 0 .921.382l.136-.074c.561-.306 1.175.308.87.869l-.075.136a.64.64 0 0 0 .382.92l.149.045c.612.18.612 1.048 0 1.229l-.15.043a.64.64 0 0 0-.38.921l.074.136c.305.561-.309 1.175-.87.87l-.136-.075a.64.64 0 0 0-.92.382l-.045.149c-.18.612-1.048.612-1.229 0l-.043-.15a.64.64 0 0 0-.921-.38l-.136.074c-.561.305-1.175-.309-.87-.87l.075-.136a.64.64 0 0 0-.382-.92l-.148-.045c-.613-.18-.613-1.048 0-1.229l.148-.043a.64.64 0 0 0 .382-.921l-.074-.136c-.306-.561.308-1.175.869-.87l.136.075a.64.64 0 0 0 .92-.382zM14 12.5a1.5 1.5 0 1 0-3 0 1.5 1.5 0 0 0 3 0" aria-hidden="true"/>
+                    </svg> <!-- Icono del servicio -->
+                </a>
+                <h4 aria-label="nuestros servicios" class="font-semibold text-base">
+                    Nuestros servicios
+                </h4> <!-- Nombre del servicio -->
+            </div>
+
+            <div aria-hidden="true" class="text-center flex flex-col justify-center items-center"> <!-- Seccion del servicio -->
+                <a href="./servicios_terceros.html" aria-label="dirigirse a los servicios de terceros"
+                class="p-2 border border-4 hover:scale-103 transition-transform hover:bg-[#e8ce88] active:bg-[#e8ce8883]">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="35px" height="35px" fill="currentColor" class="bi bi-person-plus-fill" viewBox="0 0 16 16" aria-label="svg para los servicios de terceros">
+                        <path d="M1 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6" aria-hidden="true"/>
+                        <path fill-rule="evenodd" d="M13.5 5a.5.5 0 0 1 .5.5V7h1.5a.5.5 0 0 1 0 1H14v1.5a.5.5 0 0 1-1 0V8h-1.5a.5.5 0 0 1 0-1H13V5.5a.5.5 0 0 1 .5-.5" aria-hidden="true"/>
+                    </svg> <!-- Icono del servicio -->
+                </a>
+                <h4 aria-label="servicios de terceros" class="font-semibold text-base">
+                    Servicios de terceros
+                </h4> <!-- Nombre del servicio -->
+            </div>
+            
+            <div aria-hidden="true" class="text-center flex flex-col justify-center items-center"> <!-- Apartado para el servicio -->
+                <a href="./mi_tarjeta.html" aria-label="dirigirse a la opcion de mi tarjeta"
+                class="p-2 border border-4 hover:scale-103 transition-transform hover:bg-[#e8ce88] active:bg-[#e8ce8883]">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="35px" height="35px" fill="currentColor" class="bi bi-credit-card-2-back-fill" viewBox="0 0 16 16" aria-label="svg de tarjeta de credito">
+                        <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v5H0zm11.5 1a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h2a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5zM0 11v1a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-1z" aria-hidden="true"/>
+                    </svg> <!-- Icono del servicio -->
+                </a>
+                <h4 aria-label="mi tarjeta" class="font-semibold text-base">
+                    Mi tarjeta
+                </h4> <!-- Nombre del servicio -->
+            </div>
+        </div>
+    </section> <!-- Fin de la seccion de los servicios -->
+</body>
+</html>
